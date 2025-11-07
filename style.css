@@ -1,0 +1,623 @@
+   /* --- Minimal CSS for Pizza Theme --- */
+
+   /* Use Oswald for the navbar brand and links */
+   .navbar-brand,
+   .nav-link {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+
+   }
+
+   /* Style the Brand Logo */
+   .navbar-brand {
+       font-size: 1.75rem !important;
+       /* Bigger brand text */
+       font-weight: 700;
+       color: #FF6600 !important;
+       margin-left: 2rem !important;
+       /* Fun, fiery orange */
+   }
+
+   .navbar-brand:hover {
+       color: #FF8c33 !important;
+       /* Lighter orange on hover */
+   }
+
+   /* Style the nav links */
+   .nav-link {
+       font-weight: 400;
+       font-size: 1.3rem !important;
+       margin-left: 1rem !important;
+       /* Add a little space between links */
+   }
+
+   /* Style the active/hover link */
+   .nav-link.active,
+   .nav-link:hover {
+       color: #FF6600 !important;
+       /* Use !important to override Bootstrap's default */
+   }
+
+   /* --- Style for the new Sign In button --- */
+   .btn-pizza {
+       font-family: 'Oswald', sans-serif !important;
+       font-size: 1.3rem !important;
+
+       /* Match the other fonts */
+       text-transform: uppercase !important;
+       font-weight: 700 !important;
+       background-color: #FF6600 !important;
+       /* Fiery orange */
+       border-color: #FF6600 !important;
+       color: #fff !important;
+       /* White text */
+   }
+
+   .btn-pizza:hover {
+       background-color: #FF8c33 !important;
+       /* Lighter orange on hover */
+       border-color: #FF8c33 !important;
+       color: #fff !important;
+   }
+
+   /* --- Hero Section Styles --- */
+
+   .hero-section {
+       position: relative;
+       /* Needed to position the video and overlay */
+       height: 90vh;
+       /* 90% of the viewport height (so you can see the navbar) */
+       overflow: hidden;
+       /* Hides any part of the video that goes off-screen */
+       color: #fff;
+       /* Default text color for this section */
+   }
+
+   .video-background {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+       /* This makes the video cover the area, cropping as needed */
+       z-index: -1;
+       /* Puts the video BEHIND the content */
+   }
+
+   .video-overlay {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       background-color: rgba(0, 0, 0, 0.6);
+       /* Black with 60% opacity */
+       z-index: 0;
+       /* Sits on top of the video, but behind the text */
+   }
+
+   .hero-content {
+       position: relative;
+       /* Ensures this content stays on top of the overlay */
+       z-index: 1;
+       max-width: 800px;
+       /* Stops text from getting too wide on big screens */
+       padding: 2rem;
+       /* Adds some space on smaller screens */
+   }
+
+   .hero-title {
+       font-family: 'Oswald', sans-serif;
+       font-size: 4.5rem;
+       /* Big, bold title */
+       font-weight: 700;
+       color: #FF6600;
+       /* Your fiery orange color */
+       text-transform: uppercase;
+   }
+
+   .hero-tagline {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.5rem;
+       font-weight: 400;
+       margin-top: 1rem;
+   }
+
+   /* --- Style for the secondary button --- */
+   .btn-outline-light {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-weight: 700;
+   }
+
+   /* --- About Section Styles --- */
+
+   .about-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #343a40;
+       /* A dark color, not quite black */
+       margin-bottom: 1.5rem;
+       /* Space below the title */
+   }
+
+   .about-text {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       line-height: 1.7;
+       /* Makes text easier to read */
+       color: #555;
+       /* A softer gray for reading */
+   }
+
+   /* --- Menu Highlights Section Styles --- */
+
+   .menu-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #343a40;
+       /* Dark color */
+   }
+
+   .menu-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       color: #555;
+   }
+
+   /* --- Pizza Card Styles --- */
+   .card {
+       transition: transform 0.2s ease-in-out;
+       /* Adds a subtle zoom effect */
+   }
+
+   .card:hover {
+       transform: scale(1.03);
+       /* Zoom on hover */
+   }
+
+   .card-title {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-weight: 700;
+       color: #343a40;
+   }
+
+   .card-text {
+       font-family: 'Lato', sans-serif;
+       font-size: 0.95rem;
+       color: #555;
+       flex-grow: 1;
+       /* Makes description take up space, pushing price down */
+   }
+
+   .card-price {
+       font-family: 'Oswald', sans-serif;
+       font-size: 1.5rem;
+       font-weight: 700;
+       color: #FF6600;
+       /* Your fiery orange brand color */
+       margin-bottom: 1rem;
+   }
+
+   /* Style for the "View Full Menu" button */
+   .view-menu-btn {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-weight: 700;
+   }
+
+   /* --- Special Offers Section Styles --- */
+
+   .offers-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #FF6600;
+       /* Fiery orange on dark background */
+       font-size: 2.5rem;
+   }
+
+   .offers-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       color: #ccc;
+       /* A softer light gray */
+   }
+
+   /* --- Offer Card "Coupon" Style --- */
+   .offer-card {
+       /* This creates the dashed "coupon" border */
+       border: 3px dashed rgba(255, 255, 255, 0.4);
+       border-radius: 0.5rem;
+       /* Bootstrap's standard rounded corner */
+
+       /* These flex properties help center content if cards are different heights */
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+
+       transition: all 0.3s ease;
+   }
+
+   .offer-card:hover {
+       border-color: #FF6600;
+       /* Border becomes orange on hover */
+       transform: scale(1.02);
+       /* Slight zoom on hover */
+   }
+
+   .offer-name {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-size: 2.2rem;
+       font-weight: 700;
+   }
+
+   .offer-desc {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       margin-bottom: 1rem;
+   }
+
+   .offer-code {
+       font-family: 'Lato', sans-serif;
+       font-size: 1rem;
+   }
+
+   .offer-price {
+       font-family: 'Oswald', sans-serif;
+       font-size: 2.8rem;
+       font-weight: 700;
+       color: #FF6600;
+       /* Fiery orange for the price */
+       line-height: 1;
+   }
+
+   .offer-price-original {
+       font-size: 1.2rem;
+       font-weight: 400;
+       color: #999;
+       text-decoration: line-through;
+       margin-right: 0.5rem;
+   }
+
+
+   /* Optional: Make carousel images a bit darker to help text stand out */
+   .carousel-item img {
+       filter: brightness(0.9);
+   }
+
+
+   /* --- Gallery Section Styles (CSS Grid) --- */
+
+   /* Style the section titles (you might already have these) */
+   .gallery-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #343a40;
+   }
+
+   .gallery-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       color: #555;
+   }
+
+   /* The Grid Container */
+   .gallery-grid-parent {
+       display: grid;
+       /* This creates 4 equal columns */
+       grid-template-columns: repeat(4, 1fr);
+       /* This sets a base height for our rows */
+       grid-auto-rows: 250px;
+       gap: 0.75rem;
+       /* 12px gap, like Bootstrap's g-3 */
+   }
+
+   /* The Grid Items (all of them) */
+   .gallery-item {
+       position: relative;
+       /* For the overlay */
+       overflow: hidden;
+       /* Hides image overflow */
+       border-radius: 0.5rem;
+       /* Matches card rounding */
+       box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+   }
+
+   .gallery-item img {
+       width: 100%;
+       height: 100%;
+       object-fit: cover;
+       /* CRITICAL: makes image fill div */
+       transition: transform 0.3s ease;
+   }
+
+   /* --- Specific Grid Item Sizes --- */
+   .gallery-item-1 {
+       grid-column: span 2;
+       /* Span 2 columns */
+       grid-row: span 2;
+       /* Span 2 rows */
+   }
+
+   .gallery-item-2 {
+       grid-column: span 1;
+       grid-row: span 1;
+   }
+
+   .gallery-item-3 {
+       grid-column: span 1;
+       /* Resizing an image to a smaller size is called - */
+       grid-row: span 2;
+       /* Make this one TALL */
+   }
+
+   .gallery-item-4 {
+       grid-column: span 1;
+       grid-row: span 1;
+   }
+
+   /* --- The Text Overlay --- */
+   .gallery-overlay {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+       background: rgba(0, 0, 0, 0.6);
+       /* Dark overlay */
+       color: #fff;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       opacity: 0;
+       /* Hidden by default */
+       transition: opacity 0.3s ease;
+   }
+
+   .gallery-overlay h5 {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-size: 1.5rem;
+       font-weight: 700;
+       transform: translateY(10px);
+       /* Start slightly down */
+       transition: transform 0.3s ease;
+   }
+
+   /* --- Hover Effects --- */
+   .gallery-item:hover .gallery-overlay {
+       opacity: 1;
+       /* Show overlay */
+   }
+
+   .gallery-item:hover .gallery-overlay h5 {
+       transform: translateY(0);
+       /* Move text up */
+   }
+
+   .gallery-item:hover img {
+       transform: scale(1.05);
+       /* Zoom in image */
+   }
+
+
+   /* --- RESPONSIVE --- */
+   @media (max-width: 768px) {
+       .gallery-grid-parent {
+           /* On mobile, stack everything in one column */
+           grid-template-columns: 1fr;
+           grid-auto-rows: 300px;
+           /* Give all photos a fixed height */
+       }
+
+       /* On mobile, reset all spans to default */
+       .gallery-item-1,
+       .gallery-item-2,
+       .gallery-item-3,
+       .gallery-item-4 {
+           grid-column: auto;
+           grid-row: auto;
+       }
+   }
+
+   /* --- Testimonial Section Styles --- */
+
+   .reviews-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #FF6600;
+       /* Fiery orange on dark */
+       font-size: 2.5rem;
+   }
+
+   .reviews-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       color: #ccc;
+       /* Soft light gray */
+   }
+
+   /* --- Individual Testimonial Style --- */
+   .testimonial-item {
+       /* Ensures all slides are the same height to prevent "jiggling" */
+       min-height: 250px;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+   }
+
+   .testimonial-stars {
+       font-size: 1.75rem;
+       /* Use a bright yellow for the emoji stars */
+       color: #FFc107;
+       margin-bottom: 1rem;
+   }
+
+   .testimonial-text {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.25rem;
+       /* Make the quote stand out */
+       font-style: italic;
+       font-weight: 400;
+       line-height: 1.6;
+       margin-bottom: 1.5rem;
+   }
+
+   .testimonial-author {
+       font-family: 'Oswald', sans-serif;
+       font-size: 1.1rem;
+       text-transform: uppercase;
+       font-weight: 700;
+       color: #FF6600;
+       /* Use brand color for the author */
+   }
+
+   /* --- Style Carousel Dots for Dark Background --- */
+   .carousel-indicators [data-bs-target] {
+       background-color: #fff;
+       opacity: 0.5;
+       /* Faded white for inactive dots */
+   }
+
+   .carousel-indicators .active {
+       opacity: 1;
+       /* Solid white for the active dot */
+   }
+
+   /* --- Footer Section Styles --- */
+
+   .footer-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #FF6600;
+       /* Fiery orange for titles */
+       font-size: 1.5rem;
+       margin-bottom: 1rem;
+   }
+
+   .footer-text {
+       font-family: 'Lato', sans-serif;
+       color: #ccc;
+       /* Soft light gray for readability */
+       line-height: 1.7;
+       margin-bottom: 0px !important;
+   }
+
+   .footer-text strong {
+       color: #fff;
+       /* Make labels stand out */
+   }
+
+
+   /* --- Responsive Google Map Embed --- */
+   .map-responsive {
+       overflow: hidden;
+       padding-bottom: 75%;
+       /* Sets a 4:3 aspect ratio */
+       position: relative;
+       height: 0;
+   }
+
+   .map-responsive iframe {
+       position: absolute;
+       top: 0;
+       left: 0;
+       width: 100%;
+       height: 100%;
+   }
+
+   /* --- Call to Action (CTA) Section Styles --- */
+
+   /* .cta-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #343a40;
+       font-size: 2.5rem;
+   }
+
+   .cta-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.25rem;
+       color: #555;
+       line-height: 1.6;
+       max-width: 600px;
+       margin-left: auto;
+       margin-right: auto;
+       margin-top: 1rem;
+   }
+
+   .view-menu-btn {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-weight: 700;
+   } */
+
+   /* --- How It's Made Section Styles --- */
+
+   .process-title {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       text-transform: uppercase;
+       color: #343a40;
+       /* Dark color for light background */
+   }
+
+   .process-subtitle {
+       font-family: 'Lato', sans-serif;
+       font-size: 1.1rem;
+       color: #555;
+   }
+
+   /* --- Step Styles --- */
+
+   .step-number {
+       font-family: 'Oswald', sans-serif;
+       font-weight: 700;
+       font-size: 2.5rem;
+       color: #FF6600;
+       /* Fiery orange */
+
+       /* Creates the styled circle */
+       background-color: #fff;
+       /* White background for the circle */
+       border: 2px solid #FF6600;
+       /* Orange border */
+       width: 70px;
+       height: 70px;
+       border-radius: 50%;
+       /* Makes it a perfect circle */
+
+       /* Centers the number inside the circle */
+       display: inline-flex;
+       align-items: center;
+       justify-content: center;
+
+       margin-bottom: 1.5rem;
+       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+   }
+
+   .step-title {
+       font-family: 'Oswald', sans-serif;
+       text-transform: uppercase;
+       font-weight: 700;
+       font-size: 1.5rem;
+       color: #343a40;
+       margin-bottom: 0.5rem;
+   }
+
+   .step-text {
+       font-family: 'Lato', sans-serif;
+       font-size: 1rem;
+       color: #555;
+       line-height: 1.6;
+   }
